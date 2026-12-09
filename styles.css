@@ -150,6 +150,7 @@ button, input, select { font: inherit; }
 .footer-nav { display: grid; grid-template-columns: 1fr 1fr; gap: 10px 16px; }.footer-nav a { color: #d4d8d2; font-size: 10px; }.footer-nav a:hover { color: var(--gold); }
 .footer-bottom { max-width: 1188px; min-height: 42px; margin: auto; display: flex; align-items: center; justify-content: space-between; gap: 20px; border-top: 1px solid #ffffff24; color: #aeb5ae; font-size: 9px; }
 .footer-bottom a { color: #e2c36d; white-space: nowrap; }
+.search-highlight { outline: 3px solid #efc45d; outline-offset: 3px; }
 
 @media (max-width: 900px) {
   .masthead, .nav-inner { padding-right: 18px; padding-left: 18px; }

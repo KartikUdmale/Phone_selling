@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Kamgar construction worker welfare portal: registration, renewals, claims and support." />
+    <meta name="theme-color" content="#761b1d" />
+    <title>Kamgar | Construction Worker Welfare Portal</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <div class="utility-bar">
+      <div class="utility-inner">
+        <span id="current-date">A public service initiative</span>
+        <div class="utility-links"><a href="#help">Help centre</a><span aria-hidden="true">|</span><a href="#main">English</a><span aria-hidden="true">|</span><a href="#main">मराठी</a></div>
+      </div>
+    </div>
+
+    <header class="masthead">
+      <a class="identity" href="#" aria-label="Kamgar home">
+        <span class="state-mark" aria-hidden="true"><span></span><i></i></span>
+        <span class="identity-copy"><strong>कामगार कल्याण मंडळ</strong><small>Kamgar Construction Workers Welfare Board</small></span>
+      </a>
+      <div class="masthead-side">
+        <span class="government-label">A worker-first public service portal</span>
+        <a class="login-button" href="#apply"><span aria-hidden="true">♙</span> Worker login <span aria-hidden="true">↗</span></a>
+      </div>
+    </header>
+
+    <nav class="main-nav" aria-label="Main navigation">
+      <div class="nav-inner">
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav-links"><span class="sr-only">Toggle navigation</span><span></span><span></span><span></span></button>
+        <div class="nav-links" id="nav-links">
+          <a class="nav-active" href="#">Home</a>
+          <a href="#about">About the board</a>
+          <a href="#services">Worker services <span class="nav-chevron">⌄</span></a>
+          <a href="#schemes">Welfare schemes</a>
+          <a href="#notices">Notices</a>
+          <a href="#help">Contact</a>
+        </div>
+        <form class="site-search" role="search" id="search-form">
+          <label class="sr-only" for="site-search-input">Search this website</label>
+          <input id="site-search-input" type="search" placeholder="Search this website" />
+          <button type="submit" aria-label="Search">⌕</button>
+        </form>
+      </div>
+    </nav>
+
+    <main id="main">
+      <section class="announcement" aria-label="Latest announcement">
+        <span class="announcement-label"><span aria-hidden="true">●</span> Notice</span>
+        <p><strong>Important update:</strong> Keep your worker registration details current to access available services.</p>
+        <a href="#notices">View notices <span aria-hidden="true">→</span></a>
+      </section>
+
+      <section class="hero" aria-label="Welcome to Kamgar">
+        <div class="hero-scene" aria-hidden="true">
+          <div class="scene-sun"></div><div class="scene-horizon"></div>
+          <div class="building building-back"><i></i><i></i><i></i></div>
+          <div class="building building-front"><i></i><i></i><i></i><i></i></div>
+          <div class="crane"><span></span><i></i><b></b></div>
+          <div class="worker-illustration"><i class="worker-head"></i><i class="worker-body"></i><i class="worker-arm"></i><i class="worker-helmet"></i></div>
+          <span class="scene-dots"></span>
+        </div>
+        <div class="hero-copy">
+          <span class="hero-kicker"><span></span> Maharashtra Construction Workers Welfare</span>
+          <h1>Building a stronger tomorrow, <em>together.</em></h1>
+          <p>Access welfare support, manage your worker registration, and find the services made for you and your family.</p>
+          <div class="hero-actions"><a class="button button-gold" href="#services">Explore worker services <span aria-hidden="true">→</span></a><a class="hero-text-link" href="#about">Learn about Kamgar <span aria-hidden="true">↗</span></a></div>
+        </div>
+        <div class="hero-pagination" aria-label="Banner slide">
+          <button class="slide-dot is-active" type="button" aria-label="Show welcome banner" aria-pressed="true" data-slide="0"></button>
+          <button class="slide-dot" type="button" aria-label="Show worker welfare banner" aria-pressed="false" data-slide="1"></button>
+          <button class="slide-dot" type="button" aria-label="Show registration banner" aria-pressed="false" data-slide="2"></button>
+        </div>
+        <div class="hero-count"><strong>01</strong><span>/</span>03</div>
+      </section>
+
+      <section class="services-wrap" id="services" aria-labelledby="services-title">
+        <div class="services-heading">
+          <div><span class="section-kicker">At your service</span><h2 id="services-title">Worker services</h2></div>
+          <p>Choose a service to get started. Keep your registration details handy.</p>
+        </div>
+        <div class="service-grid">
+          <a class="service-card card-green" href="#apply" data-service="New worker registration"><span class="service-icon" aria-hidden="true">▤</span><span class="service-card-copy"><strong>New worker<br />registration</strong><small>Register as a construction worker</small></span><span class="service-arrow" aria-hidden="true">↗</span></a>
+          <a class="service-card card-red" href="#apply" data-service="Apply for welfare benefits"><span class="service-icon" aria-hidden="true">⇥</span><span class="service-card-copy"><strong>Apply for welfare<br />benefits</strong><small>Submit a benefit request</small></span><span class="service-arrow" aria-hidden="true">↗</span></a>
+          <a class="service-card card-blue" href="#apply" data-service="Renew worker registration"><span class="service-icon" aria-hidden="true">✓</span><span class="service-card-copy"><strong>Renew your<br />registration</strong><small>Continue your worker membership</small></span><span class="service-arrow" aria-hidden="true">↗</span></a>
+          <a class="service-card card-ochre" href="#apply" data-service="Update worker details"><span class="service-icon" aria-hidden="true">✎</span><span class="service-card-copy"><strong>Update worker<br />details</strong><small>Review your profile information</small></span><span class="service-arrow" aria-hidden="true">↗</span></a>
+          <a class="service-card card-olive" href="#apply" data-service="Check application status"><span class="service-icon" aria-hidden="true">⌕</span><span class="service-card-copy"><strong>Check application<br />status</strong><small>Find an update on your request</small></span><span class="service-arrow" aria-hidden="true">↗</span></a>
+          <a class="service-card card-teal" href="#apply" data-service="Get help with a service"><span class="service-icon" aria-hidden="true">☏</span><span class="service-card-copy"><strong>Get help with a<br />service</strong><small>Connect with the support team</small></span><span class="service-arrow" aria-hidden="true">↗</span></a>
+        </div>
+        <p class="service-note"><span aria-hidden="true">ⓘ</span> Services shown here are a website demo. Online applications are not submitted from this page.</p>
+      </section>
+
+      <section class="about-strip" id="about">
+        <div class="about-intro"><span class="section-kicker light-kicker">Our commitment</span><h2>Support for the people who build our communities.</h2><p>Kamgar connects construction workers with clear information about registration, welfare support, and services.</p><a href="#schemes">Discover welfare support <span aria-hidden="true">→</span></a></div>
+        <div class="stat"><strong>01</strong><span>One place to find<br />worker services</span></div>
+        <div class="stat"><strong>24/7</strong><span>Information available<br />when you need it</span></div>
+        <div class="stat"><strong>4</strong><span>Simple steps to<br />get started</span></div>
+      </section>
+
+      <section class="info-section" id="schemes">
+        <div class="section-heading">
+          <div><span class="section-kicker">Support that matters</span><h2>Welfare and worker guidance</h2></div>
+          <a class="view-all" href="#apply">View all services <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="info-grid">
+          <article class="info-card"><span class="info-icon info-icon-gold" aria-hidden="true">✳</span><span class="info-label">Welfare schemes</span><h3>Explore support for you and your family</h3><p>Learn about welfare assistance and the information you may need before applying.</p><a href="#apply">Explore schemes <span aria-hidden="true">→</span></a></article>
+          <article class="info-card"><span class="info-icon info-icon-blue" aria-hidden="true">▣</span><span class="info-label">Registration guide</span><h3>Know what to prepare before you begin</h3><p>Review the basic steps and keep your documents ready for registration or renewal.</p><a href="#apply">Read the guide <span aria-hidden="true">→</span></a></article>
+          <article class="info-card" id="notices"><span class="info-icon info-icon-red" aria-hidden="true">↗</span><span class="info-label">Latest information</span><h3>Updates and public notices</h3><p>Find service updates, announcements, and important information from the board.</p><a href="#help">Browse notices <span aria-hidden="true">→</span></a></article>
+        </div>
+      </section>
+
+      <section class="apply-section" id="apply">
+        <div class="apply-copy"><span class="section-kicker light-kicker">Need a starting point?</span><h2>We’ll help you find the right service.</h2><p>Choose what you need and our demo will point you to the next step. This form does not send or store personal information.</p><div class="support-line"><span aria-hidden="true">☎</span><span><strong>Need assistance?</strong><small>Reach the support team through the contact information on your local board portal.</small></span></div></div>
+        <form class="service-form" id="service-form">
+          <label for="service-select">What do you need help with?</label>
+          <select id="service-select" name="service" required>
+            <option value="">Select a service</option>
+            <option>New worker registration</option>
+            <option>Apply for welfare benefits</option>
+            <option>Renew worker registration</option>
+            <option>Update worker details</option>
+            <option>Check application status</option>
+            <option>Get help with a service</option>
+          </select>
+          <label for="mobile-input">Mobile number <span>(optional)</span></label>
+          <input id="mobile-input" name="mobile" type="tel" inputmode="numeric" pattern="[0-9]{10}" maxlength="10" placeholder="Enter 10-digit mobile number" />
+          <button class="button button-gold form-submit" type="submit">Show next steps <span aria-hidden="true">→</span></button>
+          <p class="form-message" id="form-message" aria-live="polite"></p>
+        </form>
+      </section>
+
+      <section class="contact-section" id="help"><div><span class="section-kicker">We're here to help</span><h2>Questions about worker services?</h2><p>Use your official local welfare board website or visit a nearby facilitation centre for verified help.</p></div><a class="contact-button" href="#services">Browse services <span aria-hidden="true">→</span></a></section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-main">
+        <a class="identity footer-identity" href="#"><span class="state-mark" aria-hidden="true"><span></span><i></i></span><span class="identity-copy"><strong>कामगार कल्याण मंडळ</strong><small>Kamgar Construction Workers Welfare Board</small></span></a>
+        <p>A worker-first information portal concept. This demo is not an official government website and does not process applications.</p>
+        <div class="footer-nav"><a href="#about">About</a><a href="#services">Worker services</a><a href="#schemes">Welfare schemes</a><a href="#help">Help</a></div>
+      </div>
+      <div class="footer-bottom"><span>© 2025 Kamgar Portal Demo</span><span>For official services, use your state’s verified government portal.</span><a href="#main">Back to top ↑</a></div>
+    </footer>
+  </body>
+</html>
